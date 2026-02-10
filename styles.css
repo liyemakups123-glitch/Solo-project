@@ -1,0 +1,158 @@
+body{
+
+margin: 0;
+padding: 0;
+
+
+
+}
+
+
+nav{
+   margin: 0;
+   border-bottom: 1px solid;
+   padding: auto 0 ;
+   border-radius: 5px;
+
+}
+
+ul{
+display: flex;
+    flex-direction: row;
+
+  list-style: none;
+  justify-content: space-between;
+  margin-top: 10px;
+
+}
+
+
+
+.Tags {
+
+    display: flex;
+    
+    justify-content: end;
+    
+    margin: auto 20px auto 0;
+gap: 20px;
+    
+}
+.navtags{
+
+font-size: 1rem;
+padding: 0;
+}
+
+.Tags a{
+
+text-decoration: none;
+
+list-style: none;
+color: black;
+
+}
+
+.Tags a:hover{
+
+color: gray;
+text-decoration: underline;
+
+}
+
+
+
+
+#logo{
+
+    width: 150px;
+    height: 30px;
+}
+
+form{
+text-align: center;
+
+}
+
+.inputfields{
+
+    display: block;
+    padding: auto;
+    width: 120px;
+    height: 30px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+.cookieprompt{
+
+    margin: auto;
+    width: 575px;
+    height: fit-content;
+    border: 1px solid;
+    border-radius: 3px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    display: none;
+    box-shadow: 2px 2px 5px black;
+   
+}
+
+.messagesection a{
+
+color: blue;
+}
+
+#LoadingGif{
+
+
+width: 300px;
+
+height: 100px;
+
+}
+#LoadingGif2{
+
+
+width: 300px;
+
+height: 300px;
+
+}
+
+
+#btnexitcontainer{
+text-align: end;
+}
+
+#btnexit{
+
+border: none;
+background-color: white;
+opacity: 0.3;
+}
+
+#btnexit:hover{
+color: brown;
+font-weight: 700;
+font-size: 19px;
+
+}
+
+#btnexit:disabled{
+
+cursor: not-allowed;
+
+}
+
+.messagesection {
+
+display: block;
+text-align: center;
+margin: 0 auto;
+
+}
+
